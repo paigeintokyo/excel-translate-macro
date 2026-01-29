@@ -57,10 +57,15 @@ See [Microsoft's TRANSLATE function documentation](https://support.microsoft.com
 
 ## How It Works
 
+
 1. Creates a copy of the active sheet (preserving formatting)
 2. Identifies all cells containing text constants
 3. Replaces each text cell with a `=TRANSLATE()` formula referencing the original
 4. Optionally converts the formula results to static values
+
+### YouTube
+[![Excel VBA: Auto-Translate a Worksheet to a New Sheet using TRANSLATE](https://github.com/user-attachments/assets/d38829a4-9dc1-46cf-b688-6bb50c8b1a44)](https://www.youtube.com/watch?v=dTq9r5KzsKo)
+
 
 ## Troubleshooting
 
