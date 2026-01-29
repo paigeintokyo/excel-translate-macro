@@ -53,7 +53,7 @@ Or manually:
 | `zh-Hans` | Chinese (Simplified) |
 | `zh-Hant` | Chinese (Traditional) |
 
-See [Microsoft's TRANSLATE function documentation](https://support.microsoft.com/en-us/office/translate-function-in-excel) for a complete list of supported languages.
+See [Microsoft's TRANSLATE function documentation](https://support.microsoft.com/en-us/office/translate-function-d34f71c7-2ffe-409a-9a63-5eb5e91aa3dd) for a complete list of supported languages.
 
 ## How It Works
 
